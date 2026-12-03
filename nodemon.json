@@ -1,0 +1,20 @@
+{
+  "watch": [
+    "server.ts",
+    "routes",
+    "api",
+    "middleware",
+    "utils",
+    "config"
+  ],
+  "ext": "ts,js,json",
+  "ignore": [
+    "data.json",
+    "src/**",
+    "dist/**",
+    "node_modules/**",
+    ".git/**",
+    "ml_service/**"
+  ],
+  "exec": "tsx server.ts"
+}

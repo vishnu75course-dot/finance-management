@@ -1,0 +1,365 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "vishnu",
+      "email": "vishnu@gmail.com",
+      "password": "$2b$10$l..MLXTKYkDAvL9UYgtPiOzo7u7JMKZF7vhF15.YSOh1wm.YWSUOu",
+      "monthlyIncome": 19500,
+      "currency": "₹"
+    },
+    {
+      "id": "1777699840435",
+      "name": "prasath",
+      "email": "prasath@gmail.com",
+      "password": "$2b$10$s5qaJ0OTJQfBOJmJYqdaLuPBh5A6fgyYOHgOHSDH5IWuDnjylp3ZG",
+      "monthlyIncome": 0,
+      "currency": "₹"
+    },
+    {
+      "id": "1777700228835",
+      "name": "vijay",
+      "email": "vijay@gmail.com",
+      "password": "$2b$10$DPIwLAT1O5nzq7h/gs6UnePDJ9Nb/PKwV2do7Nnehg8Ep6g2VBRGK",
+      "monthlyIncome": 0,
+      "currency": "₹"
+    },
+    {
+      "id": "1777702265848",
+      "name": "ajith",
+      "email": "ajith@gmail.com",
+      "password": "$2b$10$oVRZFsnvyrEZM2XBnm0jFeH9lBIYBVpRYbpC0.WGMBdYE4dsMxMJO",
+      "monthlyIncome": 0,
+      "currency": "₹"
+    },
+    {
+      "id": "1777702534531",
+      "name": "aijth",
+      "email": "aijth@gmail.com",
+      "password": "$2b$10$6CzvrR3YM0TAXdh26WFtXukkG.gqnNsDcjURPjtEbbvQ1eVgS5lte",
+      "monthlyIncome": 0,
+      "currency": "₹"
+    },
+    {
+      "id": "1779340892817",
+      "name": "vishnu",
+      "email": "s.vishnuprasath1705@gmail.com",
+      "password": "$2b$10$tvNrtC0v2Om6Q47pb/BnWusEI2zQPbKNk3WaiE.7prNKnUqfhJv7O",
+      "monthlyIncome": 50000,
+      "currency": "$"
+    },
+    {
+      "id": "1796050765925",
+      "name": "Test User",
+      "email": "test_1796050764845@example.com",
+      "phone": "9566464471",
+      "password": "$2b$10$Rlc2mLVaHYh.5ynic9UHN.6EyezTmSreSNV2K67NG9pxKqYvBjUCy",
+      "monthlyIncome": 50000,
+      "currency": "₹"
+    },
+    {
+      "id": "1796050936715",
+      "name": "kumareswari",
+      "email": "kumareswariwari@gmail.com",
+      "phone": "9566464471",
+      "password": "$2b$10$7XOcIcrUwLwQHv.7a1Zb2.mJV3euoSJhPHenagEZFjXJtzDJ3nnWO",
+      "monthlyIncome": 50000,
+      "currency": "₹"
+    },
+    {
+      "id": "1796051479808",
+      "name": "vishnu prasath",
+      "email": "vishnu1@gmail.com",
+      "phone": "9566464471",
+      "password": "$2b$10$4mEL8zUBicN8agJHcyIwMuSPUP9lMAGkEecPm79pvDKGUIRXUPuaO",
+      "monthlyIncome": 50000,
+      "currency": "₹"
+    },
+    {
+      "id": "1796055264875",
+      "name": "kumareswari",
+      "email": "kumareswariwari1@gmail.com",
+      "phone": "9566464471",
+      "password": "$2b$10$b2ihZngKlsZbG4frdVagDubZDgDUxajM.otBHOyVQ0/T/Zfy/7d5S",
+      "monthlyIncome": 50000,
+      "currency": "₹"
+    },
+    {
+      "id": "1796058665481",
+      "name": "DB Test User",
+      "email": "db_test_1796058665087@example.com",
+      "phone": "",
+      "password": "$2b$10$Jgkyf0ts7XMhLliIOJ4umuRsHj6UAhBU5uR8H0VZ0qA2miQmn.ONu",
+      "monthlyIncome": 50000,
+      "currency": "₹"
+    },
+    {
+      "id": "1796058690509",
+      "name": "DB Test User",
+      "email": "db_test_1796058690135@example.com",
+      "phone": "",
+      "password": "$2b$10$KD/ZECaHClE4bPinyllCNe/Rvyoy2NL9pEb96LGzFUm7RiLexxN3W",
+      "monthlyIncome": 50000,
+      "currency": "₹"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "mx3gvnoxoqr0",
+      "userId": "1796051479808",
+      "user_id": "1796051479808",
+      "amount": 120,
+      "category": "Food",
+      "title": "Groceries UPI",
+      "type": "expense",
+      "date": "2026-11-30",
+      "created_at": "2026-11-30T16:12:56.625Z"
+    },
+    {
+      "id": "mx3f5tdo09is",
+      "userId": "1796051479808",
+      "user_id": "1796051479808",
+      "amount": 15000,
+      "category": "Salary",
+      "title": "Salary",
+      "type": "income",
+      "date": "2026-11-30",
+      "created_at": "2026-11-30T15:24:51.324Z"
+    },
+    {
+      "id": "mx3er6hesx5t",
+      "userId": "1796051479808",
+      "user_id": "1796051479808",
+      "amount": 2000,
+      "category": "Others",
+      "title": "Freelancing",
+      "type": "income",
+      "date": "2026-11-30",
+      "created_at": "2026-11-30T15:13:28.466Z"
+    },
+    {
+      "id": "mx3epktpckxr",
+      "userId": "1796051479808",
+      "user_id": "1796051479808",
+      "amount": 500,
+      "category": "Travel",
+      "title": "Petrol",
+      "type": "expense",
+      "date": "2026-11-29",
+      "created_at": "2026-11-30T15:12:13.741Z"
+    },
+    {
+      "title": "gas",
+      "amount": 900,
+      "category": "Others",
+      "date": "2026-05-19",
+      "type": "expense",
+      "id": "1779209328208"
+    },
+    {
+      "title": "food",
+      "amount": 200,
+      "type": "expense",
+      "category": "Food",
+      "date": "2026-05-16",
+      "id": "1778953949912"
+    },
+    {
+      "title": "gas",
+      "amount": 1000,
+      "category": "Others",
+      "date": "2026-05-16",
+      "type": "expense",
+      "id": "1778953768663"
+    },
+    {
+      "title": "wifi",
+      "amount": 500,
+      "category": "Internet",
+      "date": "2026-05-16",
+      "type": "expense",
+      "id": "1778953553909"
+    },
+    {
+      "title": "electricity",
+      "amount": 1600,
+      "type": "expense",
+      "category": "Others",
+      "date": "2026-05-03",
+      "id": "1777824495346"
+    },
+    {
+      "title": "fees",
+      "amount": 5000,
+      "type": "expense",
+      "category": "Others",
+      "date": "2026-05-03",
+      "id": "1777824455318"
+    },
+    {
+      "title": "market",
+      "amount": 2484,
+      "type": "expense",
+      "category": "Others",
+      "date": "2026-05-03",
+      "id": "1777824142285"
+    },
+    {
+      "title": "food",
+      "amount": 200,
+      "type": "expense",
+      "category": "Food",
+      "date": "2026-04-04",
+      "id": "1777824106820"
+    },
+    {
+      "title": "salary",
+      "amount": 500,
+      "type": "income",
+      "category": "Salary",
+      "date": "2026-04-01",
+      "id": "1777824060342"
+    },
+    {
+      "title": "cab",
+      "amount": 300,
+      "type": "expense",
+      "category": "Others",
+      "date": "2026-05-02",
+      "id": "1777728669146"
+    },
+    {
+      "title": "super market",
+      "amount": 200,
+      "type": "expense",
+      "category": "Others",
+      "date": "2026-05-02",
+      "id": "1777728651865"
+    },
+    {
+      "title": "salary",
+      "amount": 19500,
+      "type": "income",
+      "category": "Salary",
+      "date": "2026-05-02",
+      "id": "1777653000660"
+    }
+  ],
+  "budgets": [
+    {
+      "category": "Food",
+      "limit": 233,
+      "spent": 200
+    },
+    {
+      "id": "mx3f6es9",
+      "userId": "1796051479808",
+      "user_id": "1796051479808",
+      "category": "Food",
+      "limit": 4000,
+      "spent": 0
+    },
+    {
+      "id": "mx3gvz11",
+      "userId": "1796051479808",
+      "user_id": "1796051479808",
+      "category": "Travel",
+      "limit": 2000,
+      "spent": 0
+    }
+  ],
+  "goals": [
+    {
+      "id": "1",
+      "title": "Buy Laptop",
+      "target": 60000,
+      "current": 20000
+    },
+    {
+      "id": "2",
+      "title": "Europe Trip",
+      "target": 30000,
+      "current": 12000
+    },
+    {
+      "title": "car",
+      "target": 500000,
+      "current": 100000,
+      "id": "1777653240808"
+    },
+    {
+      "id": "mx3g4x4p",
+      "userId": "1796051479808",
+      "user_id": "1796051479808",
+      "title": "Vacation (December 2026)",
+      "target": 20000,
+      "current": 0
+    },
+    {
+      "id": "mx3g84oe",
+      "userId": "1796051479808",
+      "user_id": "1796051479808",
+      "title": "New Phone",
+      "target": 30000,
+      "current": 5000
+    },
+    {
+      "id": "mx3gvcvc",
+      "userId": "1796051479808",
+      "user_id": "1796051479808",
+      "title": "Emergency Fund Goal",
+      "target": 100000,
+      "current": 0
+    }
+  ],
+  "reminders": [
+    {
+      "title": "jjk",
+      "amount": 14,
+      "category": "Housing",
+      "dueDate": "2026-05-15",
+      "status": "paid",
+      "id": "1778954184078"
+    },
+    {
+      "title": "gas",
+      "amount": 900,
+      "category": "Others",
+      "dueDate": "2026-05-22",
+      "status": "paid",
+      "id": "1779209314299"
+    },
+    {
+      "title": "bill",
+      "amount": 23,
+      "category": "Utilities",
+      "dueDate": "2026-05-22",
+      "status": "pending",
+      "id": "1779341213756"
+    },
+    {
+      "id": "mx3gw7jn",
+      "userId": "1796051479808",
+      "user_id": "1796051479808",
+      "title": "Rent (Monthly)",
+      "amount": 0,
+      "category": "Housing",
+      "dueDate": "2026-12-01",
+      "status": "pending"
+    }
+  ],
+  "insights": [
+    {
+      "id": "1",
+      "type": "warning",
+      "message": "You spent 32% more on food this week.",
+      "category": "Food"
+    },
+    {
+      "id": "2",
+      "type": "tip",
+      "message": "Weekend spending is 15% higher than average.",
+      "category": "Others"
+    }
+  ]
+}
